@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=playfair+Display:wght@400;700&family=roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Mos busness - boulangerie artisannal</title>-->
+</head>
+<body>
+    <!--=================== En tete avec navigation====================-->
+     <header>
+        <div class="contenair">
+            <div class="logo">
+               <h1 class="t">Boulangerie Mos Business</h1>
+            </div>
+            <nav class="menu">
+               <a href="index.html">Accueil</a>
+               <a href="produits.html">Produits</a>
+               <a href="panier.html">Service</a>
+               <a href="apropos.html">A propos</a>
+               <a href="contact.html">Contact</a>
+           </nav>
+        </div>
+     </header>
+     <!--==================== Page produits======================-->
+     <section class="page-produits">
+      <div class="contenair">
+         <h1>Nos Délicieux produits</h1>
+         <p>Découvrez notre selection de pains,gateaux et sandwichs de melleurs qualites</p>
+      </div>
+     </section>
+    
+     <!--==================== Section produits ==================-->
+     <section class="produits">
+      <div class="contenair">
+         <!--================ Pains =============================-->
+         <div class="categorie" id="pains">
+            <h2>Pains Tranditionnels</h2>
+            <p class="descripion">
+               Nos pains sont préparés chaques jour avec des ingredientsselectionnés et 
+               cuits au feu du bois pour un gout authentique.
+            </p>
+            <div class="produits-grid">
+               <!--========== Produit 1 ===========================-->
+               <div class="produits-card" data-category="pains">
+                  <div class="produits-img" style="background-image: url(Photos/p9.png);"></div>
+                  <div class="produits-info">
+                     <h3>Pains Special</h3>
+                     <p class="descripion-p">
+                        Italien, léger et aéré avec une gout épaisse
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">2$</span>
+                        <button class="btn-ajouter" onclick="addToCart('Pain special',2)">Ajouter</button>
+                  </div>
+               </div>
+               <!--=============== Produit 2 ======================-->
+               <div class="produits-card" data-category="pains">
+                  <div class="produits-img" style="background-image: url(Photos/p3.jpeg);"></div>
+                  <div class="produits-info">
+                     <h3>Pains Mignon</h3>
+                     <p class="descripion-p">
+                        Notre pains mignon signature, croustillante à l'extérieur et moelleuse à l'intérieur.
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">0.5$</span>
+                     <button class="btn-ajouter" onclick="addToCart('Pain Mignon',0.5)">Ajouter</button>
+                  </div>
+               </div>
+               <!--=============== Produit 3 =======================-->
+               <div class="produits-card" data-category="pains">
+                  <div class="produits-img" style="background-image: url(Photos/pain9.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Baguette</h3>
+                     <p class="descripion-p">
+                        Notre Baguette long et croustillant, pain classique français
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">0.5$</span>
+                     <button class="btn-ajouter" onclick="addToCart('Baguette',)">Ajouter</button>
+                  </div>
+               </div>
+               <!--========================= Produit 4===============-->
+               <div class="produits-card" data-category="pains">
+                  <div class="produits-img" style="background-image: url(Photos/pais6.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Pains complet</h3>
+                     <p class="descripion-p">
+                        Notre pains  français, Riche en fibres avec une texture dense
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">3$</span>
+                     <button class="btn-ajouter" onclick="addToCart('Pain complet',3)">Ajouter</button>
+                  </div>
+               </div>
+               <!--================== Prouits 5 =================-->
+               <div class="produits-card" data-category="pains">
+                  <div class="produits-img" style="background-image: url(Photos/painc1.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Pains brioché</h3>
+                     <p class="descripion-p">
+                        Notre pains brioché, Riche et moelleux, souvent sucré
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">2$</span>
+                     <button class="btn-ajouter" onclick="addToCart('Pain brioché',2)">Ajouter</button>
+                  </div>
+               </div>
+               <!--================ produit 6 =================-->
+               <div class="produits-card" data-category="pains">
+                  <div class="produits-img" style="background-image: url(Photos/pais1.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Pains aux céréales</h3>
+                     <p class="descripion-p">
+                        Mélange de céréales, saveur rustique
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">2.5$</span>
+                     <button class="btn-ajouter" onclick="addToCart('Pain céréales',2.5)">Ajouter</button>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <!--========================= Categorie gateaux ==============-->
+         <div class="categorie" id="gateaux">
+            <h2>Les meilleurs gateaux</h2>
+            <p class="descripion">
+               Les gateaux sont préparés chaques jour avec des ingredients selectionnés et pour les
+               gateaux des occasions speciales sont préparés par la commande
+                avec gout authentique.
+            </p>
+            <div class="produits-grid">
+               <!--========== Produit 7 ===========================-->
+               <div class="produits-card" data-category="gateaux">
+                  <div class="produits-img" style="background-image: url(Photos/gatch2.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Gateaux aux chocolat</h3>
+                     <p class="descripion-p">
+                        Riche et fondant, un classique des amateurs de chocolat
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">8$</span>
+                     <div class="produits-action">
+                        
+                        <button class="btn-ajouter" onclick="addToCart('Gateaux chocolat',8)">Ajouter</button>
+                     </div>
+                  </div>
+               </div>
+               <!--=============== Produit 8======================-->
+               <div class="produits-card" data-category="gateaux">
+                  <div class="produits-img" style="background-image: url(Photos/gats1.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Gateaux cremage</h3>
+                     <p class="descripion-p">
+                        Meilleurs gateaux avec des crèmes
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">1$</span>
+                     <div class="produits-action">
+                        
+                        <button class="btn-ajouter" onclick="addToCart('Gateaux cremage',1)">Ajouter</button>
+                     </div>
+                  </div>
+               </div>
+               <!--=============== Produit 9 =======================-->
+               <div class="produits-card" data-category="gateaux">
+                  <div class="produits-img" style="background-image: url(Photos/gatsm2.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Gateaux simple</h3>
+                     <p class="descripion-p">
+                        Le meilleurs gateaux, pour le petit déjeuner
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">3$</span>
+                     <div class="produits-action">
+                       
+                        <button class="btn-ajouter" onclick="addToCart('Gateaux simple',0.5)">Ajouter</button> </div>
+                  </div>
+               </div>
+               <!--================== Produit 10 ===============-->
+               <div class="produits-card" data-category="gateaux">
+                  <div class="produits-img" style="background-image: url(Photos/gatm3.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Gateaux de mariage</h3>
+                     <p class="descripion-p">
+                        Le meilleurs gateaux pour votre mariage
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">40$</span>
+                     <div class="produits-action">
+                        
+                        <button class="btn-ajouter" onclick="addToCart('Gateaux mariage',40)">Ajouter</button>
+                     </div>
+                  </div>
+               </div>
+               <!-- ===================== Produits 11 =============-->
+               <div class="produits-card" data-category="gateaux">
+                  <div class="produits-img" style="background-image: url(Photos/gatan3.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Gateaux d'anniversaire</h3>
+                     <p class="descripion-p">
+                        Le meilleurs gateaux pour votre anniversaire
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">20$</span>
+                     <div class="produits-action">
+                        
+                        <button class="btn-ajouter" onclick="addToCart('Gateaux anniversaire',20)">Ajouter</button>
+                     </div>
+                  </div>
+               </div>
+               <!-- ======================= Produits 12 ====================-->
+               <div class="produits-card" data-category="gateaux">
+                  <div class="produits-img" style="background-image: url(Photos/gats3.jpg);"></div>
+                  <div class="produits-info">
+                     <h3>Gateaux simple</h3>
+                     <p class="descripion-p">
+                        Le meilleurs gateaux, pour le petit déjeuner
+                     </p>
+                  </div>
+                  <div class="produits-prix">
+                     <span class="prix">0.5$</span>
+                     <div class="produits-action">
+                        <button class="btn-ajouter" onclick="addToCart('Gateaux simple',0.5)">Ajouter</button>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+          <!--================ section Sandwich ============-->
+            <div class="categorie" id="sandwichs">
+               <h2>Les meilleurs sandwichs</h2>
+               <p class="descripion">
+                  Nos sandwichs sont préparés sur commande avec des ingredients frais du jour
+               </p>
+               <div class="produits-grid">
+                  <!--========== 13 ===========================-->
+                  <div class="produits-card" data-category="sandwichs">
+                     <div class="produits-img" style="background-image: url(Photos/sand3.jpg);"></div>
+                     <div class="produits-info">
+                        <h3>Sandwich mignon </h3>
+                        <p class="descripion-p">
+                        Pain aux céréales, salade, tomate et sauce au choix
+                        </p>
+                     </div>
+                     <div class="produits-prix">
+                        <span class="prix">4$</span>
+                        <div class="produits-action">
+                           <button class="btn-ajouter" onclick="addToCart('Sandwich mignon',4)">Ajouter</button>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- ================= Produits 14 ==================-->
+                  <div class="produits-card" data-category="sandwichs">
+                     <div class="produits-img" style="background-image: url(Photos/sand2.jpg);"></div>
+                     <div class="produits-info">
+                        <h3>Sandwich salade </h3>
+                        <p class="descripion-p">
+                        Pain aux céréales, salade, tomate et sauce au choix
+                        </p>
+                     </div>
+                     <div class="produits-prix">
+                        <span class="prix">3$</span>
+                        <div class="produits-action">
+                           <button class="btn-ajouter" onclick="addToCart('Sandwich salade',3)">Ajouter</button>
+                        </div>
+                     </div>
+                  </div>
+                  <!--================= Produit 15 ================-->
+                  <div class="produits-card" data-category="sandwichs">
+                     <div class="produits-img" style="background-image: url(Photos/sand4.jpg);"></div>
+                     <div class="produits-info">
+                        <h3>Sandwich special</h3>
+                        <p class="descripion-p">
+                        Pain aux céréales, salade, tomate et sauce au choix
+                        </p>
+                     </div>
+                     <div class="produits-prix">
+                        <span class="prix">3$</span>
+                        <div class="produits-action">
+                           <button class="btn-ajouter" onclick="addToCart('sandwichs special',3)">Ajouter</button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+             </div>
+      </div>
+     </section>
+     <!-- ================= Panier flottant ==============-->
+     <!-- Panier -->
+     <div class="panier">
+      <h2>Mon Panier</h2>
+    
+      <div id="cart-items" class="empty">
+        Panier vide
+      </div>
+    
+      <div class="total" id="total">Total : 0 $</div>
+    
+      <button class="checkout" onclick="checkout()">Commander</button>
+    </div>
+     <!--============ notification d'ajout au panier============
+      <div class="notification-panier" id="notification-panier">
+         <div class="notification-content">
+         <i class="fas fa-chekc-cercle"></i>
+         <span> Produit ajouté au panier ! </span>
+         </div>
+      </div>-->
+      <!--============= Section pied de page ====================-->
+      <footer>
+         <div class="contenair">
+            <div class="footer-grid">
+               <div class="footer-cool">
+                  <h3>Mos Business</h3>
+                  <p>Boulangerie artisannale fabriquant des produits de qualité.
+                     Notre engagement : du gout, de la fraicheur et du savoir-faire.
+                  </p>
+               </div>
+               <div class="footer-cool">
+                  <h4>Horaire d'ouverture</h4>
+                  <ul class="horaire">
+                     <li>Lundi - Vendredi: 6h30 - 20h00</li>
+                     <li>Samedi: 6h30 - 20h30</li>
+                     <li>Dimanche 6h30 - 13h00</li>
+                  </ul>
+               </div>
+               <div class="footer-cool">
+                  <h4>Liens rapides</h4>
+                  <ul class="footer-liens">
+                     <li><a href="index.html">Accueil</a></li>
+                     <li><a href="produits.html">Nos produits</a></li>
+                     <li><a href="panier.html">Service</a></li>
+                     <li><a href="apropos.html">A propos</a></li>
+                     <li><a href="contact.html">Contact</a></li>
+                  </ul>
+               </div>
+                <div class="footer-cool">
+                  <h4>Coordonnées</h4>
+                  <ul class="contact-info">
+                     <li>Address: 3e av Motumbe, Kisangani </li>
+                     <li>Contact: +243827716633</li>
+                     <li>E-mail: mosbusn@gmail.com</li>
+                  </ul>
+                </div>
+                
+            </div> 
+            <div class="footer-b">
+               <p>&copy; 2026 Mos Busnness - Boulangerie artisannale. tous droits réserves</p>
+             </div>
+         </div>
+      </footer>
+      <script src="script.js"></script>
+</body>
+</html>
